@@ -1,0 +1,80 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 50px;
+  background: #1e1e2f;
+  color: #fff;
+  border-bottom: 1px solid #2d2d44;
+  
+  /* Navbar fixed properties */
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  box-sizing: border-box;
+}
+
+/* Home container top padding */
+.home-container {
+  padding-top: 95px; 
+}
+
+.nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-icon {
+  color: #61afef;
+  width: 32px;
+  height: 32px;
+}
+
+.brand-title {
+  font-size: 1.8rem; /* Font size badha diya gaya hai */
+  font-weight: 800;
+  color: #fff;
+  text-decoration: none;
+  letter-spacing: -0.5px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-link {
+  color: #c0c0c0;
+  text-decoration: none;
+  font-size: 1.6rem; /* Links ka font size bada kiya */
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: color 0.2s;
+}
+
+.nav-link:hover {
+  color: #61afef;
+}
+
+.login-btn {
+  background: #61afef;
+  color: #1e1e2f;
+  padding: 10px 22px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 1.6rem; /* Login/Logout button ka font size bada kiya */
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.login-btn:hover {
+  background: #4ba3e3;
+  color: #1e1e2f;
+  filter: brightness(1.1);
+}
